@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
+
+# ChromaDB (will be regenerated)
+chroma_db/
+*.sqlite3
+*.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# ⚠️ CRITICAL: DO NOT IGNORE DATA FILES
+# Render needs these CSV files in the repository
+# Only ignore if files are > 100MB each
+# data/*.csv
+
+# But DO ignore processed data
+data/*.pkl
+data/*.parquet
+data/cache/
